@@ -93,8 +93,8 @@ Contributions are welcome. Please open an issue before substantial changes, and 
 Releases are triggered by pushing a semantic version tag to `origin`.
 
 ```bash
-git tag v1.0.0
-git push origin v1.0.0
+git tag v0.0.4
+git push origin v0.0.4
 ```
 
 Pushing a tag matching `vMAJOR.MINOR.PATCH` starts the **Publish Linux Release** workflow. The workflow builds x86_64 and ARM64 packages, creates release notes, and publishes the assets to GitHub Releases.
