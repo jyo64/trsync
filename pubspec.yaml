@@ -5,7 +5,7 @@ homepage: https://github.com/jyo64/trsync
 repository: https://github.com/jyo64/trsync
 issue_tracker: https://github.com/jyo64/trsync/issues
 
-version: 1.0.0+1
+version: 0.0.4
 
 environment:
   sdk: ^3.13.5
