@@ -18,8 +18,7 @@ Trsync makes file synchronization approachable without hiding the power of `rsyn
 - File and folder pickers
 - Multiple source paths
 - Archive, verbose, recursive, delete, dry-run, progress, and fsync options
-- Live transfer percentage, transfer speed, and current file
-- Scrollable process output
+- Optional rsync progress output in the scrollable process output
 - Linux dirty/writeback memory status
 - Native Linux `.deb`, `.rpm`, and AppImage packages
 
@@ -94,8 +93,6 @@ Contributions are welcome. Please open an issue before substantial changes, and 
 Releases are triggered by pushing a semantic version tag to `origin`.
 
 ```bash
-git switch main
-git pull --ff-only origin main
 git tag v1.0.0
 git push origin v1.0.0
 ```
