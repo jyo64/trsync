@@ -40,6 +40,23 @@ Trsync provides a user-friendly way to interact with `rsync` without needing to 
 
 You can download pre-built binaries for your platform from the [Releases](https://github.com/jyo64/trsync/releases) page. Available for both x86_64 and ARM64 architectures. ⚠️ Only .deb, .rpm and AppImage packages are available at the moment.
 
+## Releasing
+
+The GitHub Actions **Publish Release** workflow runs when a `v*` tag is pushed. It builds Linux packages and creates a draft GitHub release for review.
+
+1. Set the app version in `src-tauri/tauri.conf.json` to the release version (for example, `0.0.3`).
+2. Commit the version change, then tag that commit and push both:
+
+   ```bash
+   git add README.md src-tauri/tauri.conf.json
+   git commit -m "Prepare v0.0.3 release"
+   git tag -a v0.0.3 -m "Release v0.0.3"
+   git push origin HEAD
+   git push origin v0.0.3
+   ```
+
+3. In GitHub, open **Actions → Publish Release** to monitor the workflow. Review and publish the draft release after the build completes.
+
 ## Development
 
 ### Prerequisites
